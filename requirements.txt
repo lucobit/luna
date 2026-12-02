@@ -1,0 +1,3 @@
+# 仅配对/加密会话需要；纯下载脚本 luna_download.py 只用标准库
+bleak>=0.22
+cryptography>=42.0
